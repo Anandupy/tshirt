@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Manrope", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(235, 106, 74, 0.1), transparent 28%),
+    linear-gradient(180deg, #f9f4ee 0%, #fffdf9 45%, #eef4f2 100%);
+  color: #131a22;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+canvas {
+  touch-action: manipulation;
+}
